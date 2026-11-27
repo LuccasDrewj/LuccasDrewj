@@ -1,9 +1,10 @@
 
 <h1>Oioii me chamo Luccas J!</h1>
 
-<p>Sou um estudante na area de desenvolvimento de sistemas</p>
-<p>E estou desenvolvendo conhecimentos nessas linguagens e ferramentas</p>
+<p>Técnico em Desenvolvimento de Sistemas</p>
 
+
+<p>Atualmente estou aprimorando meus conhecimentos nessas linguagens e ferramentas</p>
 <div style="display: inline_block"><br>
   <img align="center" alt="Java" height="60" width="60" src="https://github.com/tandpfun/skill-icons/blob/main/icons/Java-Dark.svg">
   <img align="center" alt="JavaScript" height="60" width="60" src="https://raw.githubusercontent.com/tandpfun/skill-icons/65dea6c4eaca7da319e552c09f4cf5a9a8dab2c8/icons/JavaScript.svg">
